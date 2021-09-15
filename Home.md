@@ -11,7 +11,7 @@ Authors:
 We are making an app allowing users select their favorite games or game genres, and get recommendations based on that.
 
 ### Platforms
-Describe the platform you intend your app to run on. By default, we expect it to run on an iOS device.
+It will run on Android devices.
 
 ## Background and motivation
 Discuss any background or motivation for the project. For example, what problem do you see and how does your application attempt to address it.
