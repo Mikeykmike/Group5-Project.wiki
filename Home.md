@@ -8,7 +8,7 @@ Authors:
 
 ## Overview
 ### Summary
-Provide a 1-3 sentence description of the project here.
+We are making an app allowing users select their favorite games or game genres, and get recommendations based on that.
 
 ### Platforms
 Describe the platform you intend your app to run on. By default, we expect it to run on an iOS device.
