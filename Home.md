@@ -1,7 +1,7 @@
-# Project Title
+# Game Finder (Generic placeholder name only, feel free to add ideas for a real app name)
 
 Authors:
-1. Developer 1 name (developer1@csu.fullerton.edu)
+1. Matt Watkins (matthewwatkins@csu.fullerton.edu)
 2. Developer 2 name (developer2@csu.fullerton.edu)
 3. Developer 3 name (developer3@csu.fullerton.edu)
 4. Developer 4 name (developer4@csu.fullerton.edu)
@@ -20,6 +20,8 @@ Discuss any background or motivation for the project. For example, what problem 
 Provide a list of your application’s features and which team member is responsible for that feature. You should have at least the same number of features as team members, but you can have more. I will not look for the implementation of other features so you can list them for future reference.
 
 Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
+
+1. Game Browser Page [Matt] - The game browser page will pull a list of games and display them neatly for the user to select and view more details.
 
 ## Progress
 ### Check-in 1
