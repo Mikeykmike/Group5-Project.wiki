@@ -23,6 +23,7 @@ Describe the purpose of each feature to help the reader imagine how this feature
 
 1. Game Browser Page [Matt] - The game browser page will pull a list of games and display them neatly for the user to select and view more details.
 2. Favorites/Search Bar Page [Jasmine Nguyen] - This will list out the different types of genres that games belong to. There will be a search bar to easily access it.
+3. Login/Options Page [Dyanna Ramirez] - This provides the user with an interface that lets them login and change user settings to their choosing. A logged in user account also allowed to have saved favorites.
 
 ## Progress
 ### Check-in 1
