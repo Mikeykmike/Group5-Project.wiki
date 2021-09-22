@@ -3,7 +3,7 @@
 Authors:
 1. Matt Watkins (matthewwatkins@csu.fullerton.edu)
 2. Developer 2 name (developer2@csu.fullerton.edu)
-3. Developer 3 name (developer3@csu.fullerton.edu)
+3. Dyanna Ramirez (dramirez2426@csu.fullerton.edu)
 4. Developer 4 name (developer4@csu.fullerton.edu)
 
 ## Overview
