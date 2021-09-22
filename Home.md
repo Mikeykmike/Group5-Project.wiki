@@ -2,7 +2,7 @@
 
 Authors:
 1. Matt Watkins (matthewwatkins@csu.fullerton.edu)
-2. Developer 2 name (developer2@csu.fullerton.edu)
+2. Jasmine Nguyen (msjas@csu.fullerton.edu)
 3. Dyanna Ramirez (dramirez2426@csu.fullerton.edu)
 4. Developer 4 name (developer4@csu.fullerton.edu)
 
@@ -22,6 +22,7 @@ Provide a list of your application’s features and which team member is respons
 Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
 
 1. Game Browser Page [Matt] - The game browser page will pull a list of games and display them neatly for the user to select and view more details.
+2. Favorites/Search Bar Page [Jasmine Nguyen] - This will list out the different types of genres that games belong to. There will be a search bar to easily access it.
 
 ## Progress
 ### Check-in 1
