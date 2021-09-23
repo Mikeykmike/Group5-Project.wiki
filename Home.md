@@ -26,11 +26,11 @@ Here is the jamboard for the visual wireframe mockups: https://jamboard.google.c
 
 ## Progress
 ### Check-in 1
-#### Developer 1 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+#### Matt Watkins:
+Created basic layout of the app with a nav bar
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Work on homepage layout
 
 #### Jasmine Nguyen:
 Created an XML that utilizes SearchView and ListView. 
