@@ -69,10 +69,9 @@ I also created a list of genres for the searchview
 Going to try to debug and eventually push the code onto the main branch.
 
 #### Michael Nguyen
- - Created basic xml page for the favorites, waiting for game items in homepage to start implementing it
-#### Todo list:
-
-
+ - Created basic xml page for the favorites
+#### Todo list
+ - Waiting for game items in homepage to start implementing it
 #### Dyanna Ramirez:
 Created a basic login page for the user.
 
