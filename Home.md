@@ -62,7 +62,7 @@ None as of yet
 -Game Detail view page connected with game browser page
 
 #### Jasmine Nguyen:
-Made a list of genres for SearchView
+I reinstalled Android Studio and I have yet to fix the bugs to see the code.
 
 #### Todo list:
 Going to try to debug and eventually push the code onto the main branch.
