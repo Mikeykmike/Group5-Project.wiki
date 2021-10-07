@@ -51,7 +51,28 @@ None as of yet
 1. create a basic login page for the user.
 
 ### Check-in 2:
-Follow the same format as Check-in 1.
+#### Matt Watkins:
+
+
+#### Todo list:
+
+#### Jasmine Nguyen:
+
+
+#### Todo list:
+
+
+#### Michael Nguyen
+
+#### Todo list:
+
+
+#### Dyanna Ramirez:
+
+
+#### Todo list:
+
+
 
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
 
