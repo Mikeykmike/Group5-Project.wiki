@@ -63,6 +63,7 @@ None as of yet
 
 #### Jasmine Nguyen:
 I reinstalled Android Studio and I have yet to fix the bugs to see the code.
+I also created a list of genres for the searchview
 
 #### Todo list:
 Going to try to debug and eventually push the code onto the main branch.
