@@ -52,12 +52,14 @@ None as of yet
 
 ### Check-in 2:
 #### Matt Watkins:
-*Wrote some API code
-*Converted activity to fragment
+-Wrote some API code
+
+-Converted activity to fragment
 
 #### Todo list:
-*Navigation code to connect with bottom bar
-*Game Detail view page connected with game browser page
+-Navigation code to connect with bottom bar
+
+-Game Detail view page connected with game browser page
 
 #### Jasmine Nguyen:
 Made a list of genres for SearchView
