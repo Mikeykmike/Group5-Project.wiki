@@ -53,6 +53,7 @@ None as of yet
 ### Check-in 2:
 #### Matt Watkins:
 Wrote some API code
+
 Converted activity to fragment
 
 #### Todo list:
