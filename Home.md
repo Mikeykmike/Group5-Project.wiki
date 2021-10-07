@@ -57,10 +57,10 @@ None as of yet
 #### Todo list:
 
 #### Jasmine Nguyen:
-
+Made a list of genres for SearchView
 
 #### Todo list:
-
+Going to try to debug and eventually push the code onto the main branch.
 
 #### Michael Nguyen
 
