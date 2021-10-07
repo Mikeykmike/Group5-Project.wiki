@@ -68,10 +68,11 @@ Going to try to debug and eventually push the code onto the main branch.
 
 
 #### Dyanna Ramirez:
+Created a basic login page for the user.
 
 
 #### Todo list:
-
+Going to try and connect it to the application and set up an options/settings page as well
 
 
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
