@@ -87,8 +87,12 @@ Going to try and connect it to the application and set up an options/settings pa
 
 
 #### Jasmine Nguyen:
+- Tried to implement RecyclerView onto the SearchBar page so it can list the all the inputted genres as the user searches
 
 #### Todo list:
+- Trying to fix bugs on why searchView has an error 
+- Learning the new code on filtering and debugging to run smoothly
+
 
 #### Michael Nguyen
 
