@@ -82,9 +82,10 @@ Going to try and connect it to the application and set up an options/settings pa
 
 ### Check-in 3:
 #### Matt Watkins:
-
+- Added code for the game detail page as well as navigation code
 #### Todo list:
-
+- Fix the back button
+- Use actual data instead of placeholder text
 
 #### Jasmine Nguyen:
 - Tried to implement RecyclerView onto the SearchBar page so it can list the all the inputted genres as the user searches
