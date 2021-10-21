@@ -80,5 +80,26 @@ Created a basic login page for the user.
 Going to try and connect it to the application and set up an options/settings page as well
 
 
+### Check-in 3:
+#### Matt Watkins:
+
+#### Todo list:
+
+
+#### Jasmine Nguyen:
+
+#### Todo list:
+
+#### Michael Nguyen
+
+#### Todo list
+ 
+#### Dyanna Ramirez:
+
+#### Todo list:
+
+
+
+
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
 
