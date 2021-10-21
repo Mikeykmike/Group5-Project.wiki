@@ -102,9 +102,12 @@ Going to try and connect it to the application and set up an options/settings pa
  - finish connecting the favorites page to the nav bar
  - load up hard coded games into the favorites page
 #### Dyanna Ramirez:
+ - set up of basic options/settings screen
 
 #### Todo list:
-
+ - learn what kind of settings we will be using specifically
+ - learn to apply those settings and add FAQ and about sections
+ - debug settings code
 
 
 
