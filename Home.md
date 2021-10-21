@@ -95,9 +95,11 @@ Going to try and connect it to the application and set up an options/settings pa
 
 
 #### Michael Nguyen
+ - Connecting the Favorites activity to the navigation bar
 
 #### Todo list
- 
+ - finish connecting the favorites page to the nav bar
+ - load up hard coded games into the favorites page
 #### Dyanna Ramirez:
 
 #### Todo list:
