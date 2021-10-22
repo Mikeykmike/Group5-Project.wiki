@@ -103,11 +103,12 @@ Going to try and connect it to the application and set up an options/settings pa
  - load up hard coded games into the favorites page
 #### Dyanna Ramirez:
  - set up of basic options/settings screen
+ - began setting up navigation for login (must debug)
 
 #### Todo list:
  - learn what kind of settings we will be using specifically
  - learn to apply those settings and add FAQ and about sections
- - debug settings code
+ - debug settings and navigation code
 
 
 
