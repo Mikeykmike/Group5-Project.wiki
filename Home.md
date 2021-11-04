@@ -124,10 +124,10 @@ Going to try and connect it to the application and set up an options/settings pa
 
 
 #### Michael Nguyen
-
+- connected favorites to navigation bar in branch
 
 #### Todo list
-
+- debugging conflicts and issues when pulling into main
 
 #### Dyanna Ramirez:
  - still figuring out navigation function
