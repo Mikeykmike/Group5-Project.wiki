@@ -112,9 +112,10 @@ Going to try and connect it to the application and set up an options/settings pa
 
 ### Check-in 4:
 #### Matt Watkins:
-
+-Added game database code with room
+-Fixed navigation issues with detail page
 #### Todo list:
-
+-Connect database code with views
 
 #### Jasmine Nguyen:
 - still figuring out how to debug recyclerview
