@@ -130,9 +130,12 @@ Going to try and connect it to the application and set up an options/settings pa
 
 
 #### Dyanna Ramirez:
-
+ - still figuring out navigation function
+ - setting up registration page along with database
 
 #### Todo list:
+ - debug settings and navigation code
+ - debug databse
 
 
 
