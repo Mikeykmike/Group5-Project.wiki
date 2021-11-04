@@ -110,6 +110,32 @@ Going to try and connect it to the application and set up an options/settings pa
  - learn to apply those settings and add FAQ and about sections
  - debug settings and navigation code
 
+### Check-in 4:
+#### Matt Watkins:
+
+#### Todo list:
+
+
+#### Jasmine Nguyen:
+
+
+#### Todo list:
+
+
+
+#### Michael Nguyen
+
+
+#### Todo list
+
+
+#### Dyanna Ramirez:
+
+
+#### Todo list:
+
+
+
 
 
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
