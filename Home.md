@@ -117,10 +117,10 @@ Going to try and connect it to the application and set up an options/settings pa
 
 
 #### Jasmine Nguyen:
-
+- still figuring out how to debug recycler and search view
 
 #### Todo list:
-
+- going to get a code working and integrate into member's code for next check
 
 
 #### Michael Nguyen
