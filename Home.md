@@ -141,9 +141,11 @@ Going to try and connect it to the application and set up an options/settings pa
 
 ### Check-in 5:
 #### Matt Watkins:
-
+- Wrote code to pull data from API with Retrofit and Moshi
+- Integrated navigation code so the bottom bar works
 #### Todo list:
-
+- Display images instead of just text data
+- Pass data to detail page
 
 #### Jasmine Nguyen:
 
