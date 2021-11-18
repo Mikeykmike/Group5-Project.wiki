@@ -146,9 +146,11 @@ Going to try and connect it to the application and set up an options/settings pa
 
 
 #### Jasmine Nguyen:
+- worked out why the app could not run
 
 #### Todo list:
-
+- need to work with group on utilizing fragments for my code
+- merge main to my branch and connect everything together
 
 
 #### Michael Nguyen
