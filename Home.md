@@ -139,6 +139,33 @@ Going to try and connect it to the application and set up an options/settings pa
  - debug settings and navigation code
  - debug databse
 
+### Check-in 5:
+#### Matt Watkins:
+
+#### Todo list:
+
+
+#### Jasmine Nguyen:
+
+#### Todo list:
+
+
+
+#### Michael Nguyen
+
+
+#### Todo list
+
+
+#### Dyanna Ramirez:
+ - updated databases for both registration and login
+ - attempted some fixes for the navigation
+
+#### Todo list:
+ - finish editing options screen
+ - debug
+ - merge code with everyone else
+
 
 
 
