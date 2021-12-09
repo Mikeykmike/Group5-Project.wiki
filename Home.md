@@ -148,9 +148,10 @@ Going to try and connect it to the application and set up an options/settings pa
 - Pass data to detail page
 
 #### Jasmine Nguyen:
-
+was able to utilize fragment onto the navigation bar
 #### Todo list:
-
+could not figure out how to search, so just added a edittext for now
+need to figure out how to properly search
 
 
 #### Michael Nguyen
